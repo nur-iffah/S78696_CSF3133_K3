@@ -1,0 +1,59 @@
+/* Base */
+body { margin: 0; font-family: Arial, sans-serif; scroll-behavior: smooth; }
+.pad { padding: 30px 20px; text-align: center; }
+.grey { background: #f4f4f4; }
+
+/* 3. Side navigation */
+.side-nav { position: fixed; top: 0; left: 0; width: 140px; height: 100%; background: #222; padding-top: 30px; z-index: 10; }
+.side-nav a { display: block; padding: 14px 20px; color: #fff; text-decoration: none; transition: background 0.3s ease; }
+.side-nav a:hover { background: #007bff; }
+.main-content { margin-left: 140px; }
+
+/* 1. Transparent image text */
+.banner { position: relative; }
+.banner img { width: 100%; height: 350px; object-fit: cover; display: block; }
+.overlay-text {
+    position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
+    color: #fff; font-size: 36px; font-weight: bold; padding: 15px 30px;
+    background: rgba(0, 0, 0, 0.5); border-radius: 8px; text-align: center;
+}
+
+/* 4. Slideshow */
+.slide { display: none; }
+.slide img { width: 100%; height: 280px; object-fit: cover; display: block; }
+
+/* 5. Profile card */
+.profile-card { width: 300px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); }
+.profile-image { width: 120px; height: 120px; border-radius: 50%; object-fit: cover; border: 3px solid #ddd; }
+.profile-name { font-size: 20px; color: #333; margin: 15px 0 5px; }
+.profile-title { font-size: 14px; color: #777; margin: 0 0 5px; }
+.profile-education { font-size: 14px; color: #999; margin: 0 0 15px; }
+.social-links a { margin: 0 8px; color: #555; text-decoration: none; transition: color 0.3s ease; }
+.social-links a:hover { color: #007bff; }
+.contact-btn { background: #000; color: #fff; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; transition: background 0.3s ease; }
+.contact-btn:hover { background: #333; }
+
+/* 6. Progress bar */
+.progress-container { width: 100%; background: #e0e0e0; border-radius: 20px; overflow: hidden; height: 30px; margin-bottom: 20px; }
+.progress-bar { height: 100%; width: 0; background: #4caf50; border-radius: 20px; transition: width 0.4s ease-in-out; }
+#increase-progress, #reset-progress { padding: 10px 20px; font-size: 16px; color: #fff; background: #4caf50; border: none; border-radius: 5px; cursor: pointer; }
+#increase-progress:hover, #reset-progress:hover { background: #45a049; }
+
+/* 7. Collapsible */
+.collapsible { background: #007bff; color: #fff; cursor: pointer; padding: 10px 20px; border: none; font-size: 16px; border-radius: 5px; transition: background-color 0.3s ease; }
+.collapsible:hover { background: #0056b3; }
+.content { margin: 20px auto 0; max-width: 500px; padding: 15px; background: #f1f1f1; border-radius: 5px; display: none; overflow: hidden; }
+
+/* 2. Form on image */
+.signup { min-height: 450px; background: url("join-bg.jpg") center / cover; display: flex; justify-content: center; align-items: center; padding: 30px 20px; }
+.form-box { width: 350px; max-width: 100%; padding: 25px; border-radius: 10px; background: rgba(255, 255, 255, 0.92); }
+.form-box h2 { margin-top: 0; text-align: center; }
+.form-box label { display: block; margin-top: 12px; font-weight: bold; }
+.form-box input { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
+.form-box button { width: 100%; margin-top: 18px; padding: 10px; background: #007bff; color: #fff; border: none; border-radius: 5px; cursor: pointer; }
+
+@media (max-width: 768px) {
+    .side-nav { width: 90px; }
+    .main-content { margin-left: 90px; }
+    .overlay-text { font-size: 22px; }
+}

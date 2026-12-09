@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>EcoKampus Volunteer Day</title>
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+    Errors found in the given code (line numbers refer to the original given code):
+    Error 1 (Line 8): .banner used position: static, so the absolute banner text was not placed on the image. Changed to position: relative.
+    Error 2 (Line 12): The banner text background was solid rgb(0, 0, 0), not transparent. Changed to rgba(0, 0, 0, 0.5).
+    Error 3 (Line 39): getElementsByClassName("slides") used the wrong class name. The class is "slide".
+    Error 4 (Line 45): slides[slideIndex] is out of range because slideIndex starts at 1. Changed to slides[slideIndex - 1].
+    Error 5 (Line 46): setTimeout(showSlides(), 3000) calls the function immediately and loops forever. Changed to setTimeout(showSlides, 3000).
+    Error 6 (Line 51): getElementById("Join") has the wrong case. The id is "join".
+    Error 7 (Line 52): progress <= 100 lets progress go above 100%. Changed to progress < 100.
+    Error 8 (Line 54): style.width = progress has no unit. Changed to progress + "%".
+    Error 9 (Line 58): querySelector("collapsible") is missing the dot. Changed to ".collapsible".
+    Error 10 (Line 61): panel.style.display = "block" uses = (assignment) instead of === (comparison).
+    -->
+
+    <!-- Side navigation (Part 2, task 5) -->
+    <nav class="side-nav">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#register">Register</a>
+        <a href="#faq">FAQ</a>
+    </nav>
+
+    <main class="main-content">
+        <!-- Banner with transparent text overlay -->
+        <section id="home" class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!-- Automatic slideshow -->
+        <section id="gallery">
+            <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+        </section>
+
+        <!-- Volunteer progress bar (percentage text, Reset button, full message) -->
+        <section id="register" class="section-pad">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar"></div>
+            </div>
+            <p id="percent">0%</p>
+            <p id="full-message" class="full-message"></p>
+            <button id="join">Join as Volunteer</button>
+            <button id="reset">Reset</button>
+        </section>
+
+        <!-- FAQ: three independent collapsible items -->
+        <section id="faq" class="section-pad">
+            <h2>Frequently Asked Questions</h2>
+            <button class="collapsible">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+            <button class="collapsible">What should I bring?</button>
+            <div class="content"><p>Bring a water bottle, gloves and a hat. Garbage bags are provided.</p></div>
+            <button class="collapsible">Is lunch provided?</button>
+            <div class="content"><p>Yes, a light lunch and drinks are provided for all volunteers.</p></div>
+        </section>
+    </main>
+
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>
