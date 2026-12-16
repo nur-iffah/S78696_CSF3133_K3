@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 260" role="img" aria-label="Laptop, mouse and USB-C hub illustration">
+  <rect x="150" y="30" width="340" height="190" rx="14" fill="#1b1f24"/>
+  <rect x="164" y="44" width="312" height="162" rx="6" fill="#ff7043"/>
+  <rect x="190" y="70" width="140" height="12" rx="6" fill="#fff" opacity=".9"/>
+  <rect x="190" y="94" width="220" height="8" rx="4" fill="#fff" opacity=".6"/>
+  <rect x="190" y="112" width="180" height="8" rx="4" fill="#fff" opacity=".6"/>
+  <rect x="100" y="220" width="440" height="14" rx="7" fill="#343a40"/>
+  <rect x="40" y="150" width="62" height="92" rx="31" fill="#f8f9fa"/>
+  <line x1="71" y1="150" x2="71" y2="190" stroke="#adb5bd" stroke-width="3"/>
+  <rect x="540" y="170" width="84" height="44" rx="10" fill="#f8f9fa"/>
+  <rect x="552" y="182" width="14" height="8" fill="#343a40"/><rect x="574" y="182" width="14" height="8" fill="#343a40"/><rect x="596" y="182" width="14" height="8" fill="#343a40"/>
+</svg>

@@ -1,0 +1,96 @@
+/* ==========================================================
+   TechZone theme (loaded AFTER Bootstrap so it can override it)
+   ========================================================== */
+
+/* 1. Theme variables: the orange replaces Bootstrap's default blue */
+:root {
+  --bs-primary: #ff5722;
+  --bs-primary-rgb: 255, 87, 34;
+  --bs-body-font-family: "Open Sans", Arial, sans-serif;
+  --tz-dark: #212529;
+  --tz-accent: #ffc107;
+}
+
+/* 2. Headings use the second Google Font (Poppins) */
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: "Poppins", Arial, sans-serif;
+}
+
+/* 3. Paragraph line height */
+p {
+  line-height: 1.6;
+}
+
+/* 4. Navbar: brand size and the active link colour */
+.navbar-brand {
+  font-size: 1.4rem;
+  text-align: center;
+}
+.navbar-dark .navbar-nav .nav-link.active {
+  color: var(--tz-accent);
+  font-weight: 600;
+}
+
+/* 5. Header with a cover background and white text */
+.site-header {
+  padding: 4rem 0 2rem;
+  background-color: var(--tz-dark);
+  background-image: linear-gradient(135deg, rgba(255, 87, 34, 0.92), rgba(33, 37, 41, 0.95));
+  background-size: cover;
+  background-position: center;
+}
+.site-header img {
+  max-width: 520px;
+  margin-top: 1rem;
+}
+
+/* 6. Primary button: Bootstrap 5.3 buttons use their own variables */
+.btn-primary {
+  --bs-btn-bg: #ff5722;
+  --bs-btn-border-color: #ff5722;
+  --bs-btn-hover-bg: #e64a19;
+  --bs-btn-hover-border-color: #d84315;
+  --bs-btn-active-bg: #d84315;
+  --bs-btn-active-border-color: #bf360c;
+  --bs-btn-focus-shadow-rgb: 255, 87, 34;
+  --bs-btn-disabled-bg: #ff5722;
+  --bs-btn-disabled-border-color: #ff5722;
+}
+
+/* 7. Cards: rounded, lift on hover */
+.card {
+  margin-bottom: 20px;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* 8. Picture area on each product card */
+.product-img {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 150px;
+  background-image: linear-gradient(135deg, #ff7043, #bf360c);
+  background-size: cover;
+}
+
+/* 9. Price text */
+.price {
+  font-family: "Poppins", Arial, sans-serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--bs-primary);
+}
+
+/* 10. Footer */
+footer {
+  background-color: var(--tz-dark);
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
